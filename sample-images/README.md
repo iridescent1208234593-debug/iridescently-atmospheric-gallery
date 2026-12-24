@@ -1,1 +1,1 @@
-Four synthetic PNG fixtures generated for this standalone package. No third-party artwork. Distributed under the repository MIT license. Regenerate using the fixture generator when editing samples.
+Four synthetic PNG fixtures generated for this standalone package. No third-party artwork. These four previously published fixtures retain their MIT grant. See [the scope of the current terms](../LICENSE). Regenerate using the fixture generator when editing samples.

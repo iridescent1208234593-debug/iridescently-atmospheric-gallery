@@ -40,6 +40,6 @@ Scroll or swipe through the gallery. Press **D** for debug controls. `?inspect` 
 
 ## Ownership and license
 
-The original gallery and this code distribution retain the [MIT license](LICENSE), including the original Codrops notice. Houmahani Kane is the original gallery author. Additional integration/discovery/palette/resource work was developed for Iridescently. Four bundled PNG fixtures were generated programmatically for this package and are distributed under the same MIT license. User-provided media keeps its own rights; the code license does not grant rights to arbitrary images.
+Commercial use of original iridescently additions covered by the [current terms](LICENSE) requires separate written permission. The original work by Houmahani Kane retains the [Codrops MIT notice](LICENSE-Codrops.txt). Previous MIT grants, including those for the four bundled synthetic fixtures, remain in force. User media is governed by its own terms.
 
 Built with Three.js, ColorThief, Vite, vite-plugin-glsl and Tweakpane. Preserve their licenses when redistributing. The original color-chip layout credit is [@thisislandscape](https://www.instagram.com/p/DU2JTU_AEwM/?img_index=3). Source repository: https://github.com/iridescent1208234593-debug/iridescently-atmospheric-gallery.
